@@ -1,0 +1,1 @@
+![Architecture After Hardening](https://github.com/DaneTrain05/Projects/assets/48533052/38796d18-b6db-4bb7-8bb5-c230f1ef9d3d)
